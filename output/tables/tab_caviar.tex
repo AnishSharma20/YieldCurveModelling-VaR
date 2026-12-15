@@ -1,0 +1,35 @@
+\begin{table}[H]
+  \TabSetup
+  \caption{CAViaR compared with EWMA98}
+  \label{tab:caviar}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l r c r r r@{}}
+    \TabPanel{6}{Panel A: all maturities}
+    \toprule
+    Model & rTL & MCS & UC/CC/DQ & Pass & Cross (\%) \\
+    \midrule
+    EWMA98 & 1.0000 &  & 4/13/25 & 15 & 5.60 \\
+    COMB-ALL & 0.9905\sig &  & 3/11/18 & 19 & 0.23 \\
+    CAViaR-SAV & 0.9784\sig &  & 10/11/16 & 17 & 65.55 \\
+    CAViaR-AS & 0.9746\sig & \inmcs & 17/16/18 & 12 & 66.35 \\
+    COMB-ALL+CAViaR & 0.9821\sig &  & 7/12/20 & 17 & 0.85 \\
+    \bottomrule
+  \end{tabular*}
+
+  \bigskip
+
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l rrrrr@{}}
+    \TabPanel{6}{Panel B: by maturity}
+    \toprule
+    Model & 3M & 1Y & 5Y & 10Y & 30Y \\
+    \midrule
+    EWMA98 & 1.0000 & 1.0000 & 1.0000 & 1.0000 & 1.0000 \\
+    COMB-ALL & 0.9827\sig & 0.9843\sig & 0.9943\sig & 0.9963\sig & 0.9949\sig \\
+    CAViaR-SAV & 0.9424\sig & 0.9682\sig & 0.9926\sig & 0.9962 & 0.9927\sig \\
+    CAViaR-AS & 0.9266\sig & 0.9694\sig & 0.9912\sig & 0.9949 & 0.9911\sig \\
+    COMB-ALL+CAViaR & 0.9567\sig & 0.9754\sig & 0.9918\sig & 0.9945\sig & 0.9923\sig \\
+    \bottomrule
+  \end{tabular*}
+  \begin{TabNote}
+  Forecasts cover 2001--2025 (6,023 dates). COMB-ALL+CAViaR adds both CAViaR models to COMB-ALL's five members. rTL is tick loss over the 23 quantiles relative to EWMA98, averaged over maturities in Panel A. UC/CC/DQ count unconditional coverage, conditional coverage and dynamic quantile rejections at 5\% in the 30 tail cells, Pass counts cells where neither UC nor CC rejects, and Cross is the share of dates with crossing quantiles. $^{*}$ marks a Diebold--Mariano $p<0.05$ against EWMA98, Holm-adjusted over the models in the table, and \checkmark{} the 90\% model confidence set, which also includes the COMB-ALL members.
+  \end{TabNote}
+\end{table}

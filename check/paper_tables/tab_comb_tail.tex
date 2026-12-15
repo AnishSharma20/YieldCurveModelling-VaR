@@ -1,0 +1,23 @@
+\begin{table}[H]
+  \TabSetup
+  \caption{COMB-ALL relative to EWMA98 by tail}
+  \label{tab:comb-tail}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l rr rr@{}}
+    \toprule
+     & \multicolumn{2}{c}{Lower tail} & \multicolumn{2}{c}{Upper tail} \\
+    \cmidrule(lr){2-3}\cmidrule(l){4-5}
+    Maturity & rTL & Cells (E/C) & rTL & Cells (E/C) \\
+    \midrule
+    3M  & 0.9180\sig & 0/0 & 0.9421\sig & 0/3 \\
+    1Y  & 0.9273\sig & 0/0 & 0.9518\sig & 2/2 \\
+    5Y  & 0.9713\sig & 2/3 & 0.9623\sig & 2/3 \\
+    10Y & 0.9698\sig & 3/2 & 0.9756\sig & 3/3 \\
+    30Y & 0.9597\sig & 0/0 & 0.9677\sig & 3/3 \\
+    \midrule
+    All maturities & & 5/5 & & 10/14 \\
+    \bottomrule
+  \end{tabular*}
+  \begin{TabNote}
+  Forecasts cover 2001--2025 (6,023 dates). rTL is the tick loss of COMB-ALL relative to EWMA98 over the 1, 2.5 and 5\% quantiles (lower tail) or the 95, 97.5 and 99\% quantiles (upper tail). E/C counts the cells where neither the unconditional nor the conditional coverage test rejects for EWMA98 and COMB-ALL, out of three per maturity and tail. $^{*}$ marks a Diebold--Mariano $p<0.05$, Holm-adjusted over the ten tests.
+  \end{TabNote}
+\end{table}

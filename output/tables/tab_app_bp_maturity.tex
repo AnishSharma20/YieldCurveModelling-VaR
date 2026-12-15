@@ -1,0 +1,53 @@
+\begin{table}[H]
+  \TabSetup
+  \caption{Maturity forecasts on log-yield and basis-point changes}
+  \label{tab:app-bp-maturity}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l r c r r r@{}}
+    \TabPanel{6}{Panel A: log-yield changes}
+    \toprule
+    Model & rTL & MCS & UC/CC/DQ & Pass & Cross (\%) \\
+    \midrule
+    \TabGroup{6}{2001--2025, 6,023 dates}
+    \TabIndent EWMA98 & 1.0000 &  & 4/13/25 & 15 & 5.60 \\
+    \TabIndent EWMA94 & 0.9970 &  & 4/11/19 & 18 & 4.03 \\
+    \TabIndent GO-GARCH & 0.9916\sig & \inmcs & 9/13/20 & 14 & 12.40 \\
+    \TabIndent EWMA98-C & 0.9939\sig &  & 13/17/27 & 12 & 15.57 \\
+    \TabIndent EWMA94-C & 0.9893\sig & \inmcs & 8/14/19 & 15 & 10.24 \\
+    \TabIndent COMB-ALL & 0.9905\sig & \inmcs & 3/11/18 & 19 & 0.23 \\
+    \TabGroup{6}{2001--2019, 4,513 dates}
+    \TabIndent EWMA98 & 1.0000 &  & 4/8/24 & 22 & 3.79 \\
+    \TabIndent EWMA94 & 0.9983 &  & 6/9/18 & 21 & 0.97 \\
+    \TabIndent GO-GARCH & 0.9948\sig & \inmcs & 10/11/18 & 18 & 12.98 \\
+    \TabIndent EWMA98-C & 0.9946\sig & \inmcs & 12/15/25 & 13 & 13.38 \\
+    \TabIndent EWMA94-C & 0.9915\sig & \inmcs & 8/9/19 & 20 & 8.84 \\
+    \TabIndent COMB-ALL & 0.9919\sig & \inmcs & 3/5/18 & 23 & 0.16 \\
+    \bottomrule
+  \end{tabular*}
+
+  \bigskip
+
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l r c r r r@{}}
+    \TabPanel{6}{Panel B: basis-point changes}
+    \toprule
+    Model & rTL & MCS & UC/CC/DQ & Pass & Cross (\%) \\
+    \midrule
+    \TabGroup{6}{2001--2025, 6,023 dates}
+    \TabIndent EWMA98 & 1.0000 &  & 12/17/24 & 13 & 1.15 \\
+    \TabIndent EWMA94 & 0.9975\sig &  & 14/16/19 & 14 & 2.04 \\
+    \TabIndent GO-GARCH & 0.9844\sig &  & 11/16/20 & 14 & 1.64 \\
+    \TabIndent EWMA98-C & 0.9780\sig &  & 8/14/23 & 15 & 25.34 \\
+    \TabIndent EWMA94-C & 0.9760\sig & \inmcs & 6/12/18 & 18 & 13.33 \\
+    \TabIndent COMB-ALL & 0.9821\sig &  & 14/15/19 & 14 & 0.00 \\
+    \TabGroup{6}{2001--2019, 4,513 dates}
+    \TabIndent EWMA98 & 1.0000 &  & 15/16/21 & 13 & 0.58 \\
+    \TabIndent EWMA94 & 0.9988 &  & 15/14/21 & 15 & 1.55 \\
+    \TabIndent GO-GARCH & 0.9832\sig &  & 13/12/20 & 17 & 2.06 \\
+    \TabIndent EWMA98-C & 0.9736\sig & \inmcs & 7/11/22 & 18 & 30.47 \\
+    \TabIndent EWMA94-C & 0.9728\sig & \inmcs & 5/5/17 & 23 & 14.93 \\
+    \TabIndent COMB-ALL & 0.9807\sig &  & 13/13/19 & 16 & 0.00 \\
+    \bottomrule
+  \end{tabular*}
+  \begin{TabNote}
+  Panel B builds the components and the regressand on basis-point changes. Columns as in Table~\ref{tab:comb}, with rTL relative to EWMA98 in the same panel and \checkmark{} the 90\% model confidence set within each panel and period.
+  \end{TabNote}
+\end{table}

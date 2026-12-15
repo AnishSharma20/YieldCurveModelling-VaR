@@ -1,0 +1,45 @@
+\begin{table}[H]
+  \TabSetup
+  \caption{EWMA coverage by maturity, 2001--2019}
+  \label{table:p1-specification-correction-2019}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l rrr c rrr@{}}
+    \toprule
+ & \multicolumn{3}{c}{5\% bond Value-at-Risk} & Tail cells & \multicolumn{3}{c}{Calibration gap (pp)} \\
+\cmidrule(lr){2-4}\cmidrule(lr){6-8}
+    Regressor and timing & Viol. (\%) & $p_{\mathrm{UC}}$ & $p_{\mathrm{CC}}$ & passing & Lower & Centre & Upper \\
+    \midrule
+    \TabGroup{8}{3M}
+    \TabIndent Variance, contemporaneous & 5.98 & \textbf{0.003} & \textbf{$<$0.001} & 0 & 0.48 & 1.38 & 0.85 \\
+    \TabIndent Std.\ dev., contemporaneous & 5.61 & 0.067 & \textbf{0.013} & 0 & 0.32 & 1.25 & 0.67 \\
+    \TabIndent Variance, lagged & 6.09 & \textbf{0.001} & \textbf{$<$0.001} & 0 & 0.65 & 1.45 & 0.93 \\
+    \TabIndent Std.\ dev., lagged & 5.85 & \textbf{0.011} & \textbf{0.002} & 0 & 0.47 & 1.35 & 0.81 \\
+\midrule
+    \TabGroup{8}{1Y}
+    \TabIndent Variance, contemporaneous & 4.37 & \textbf{0.046} & 0.096 & 3 & 0.64 & 1.77 & 0.46 \\
+    \TabIndent Std.\ dev., contemporaneous & 4.52 & 0.133 & 0.209 & 5 & 0.58 & 1.71 & 0.45 \\
+    \TabIndent Variance, lagged & 4.45 & 0.087 & 0.135 & 5 & 0.37 & 1.55 & 0.47 \\
+    \TabIndent Std.\ dev., lagged & 4.54 & 0.152 & 0.348 & 6 & 0.38 & 1.52 & 0.45 \\
+\midrule
+    \TabGroup{8}{5Y}
+    \TabIndent Variance, contemporaneous & 5.16 & 0.617 & 0.737 & 4 & 0.24 & 0.32 & 0.24 \\
+    \TabIndent Std.\ dev., contemporaneous & 4.92 & 0.803 & 0.780 & 6 & 0.24 & 0.66 & 0.31 \\
+    \TabIndent Variance, lagged & 5.10 & 0.767 & 0.664 & 3 & 0.48 & 0.35 & 0.19 \\
+    \TabIndent Std.\ dev., lagged & 4.99 & 0.965 & 0.966 & 5 & 0.24 & 0.36 & 0.34 \\
+\midrule
+    \TabGroup{8}{10Y}
+    \TabIndent Variance, contemporaneous & 4.96 & 0.910 & 0.993 & 6 & 0.33 & 0.44 & 0.17 \\
+    \TabIndent Std.\ dev., contemporaneous & 4.65 & 0.280 & 0.510 & 5 & 0.20 & 0.54 & 0.26 \\
+    \TabIndent Variance, lagged & 5.07 & 0.819 & 0.579 & 6 & 0.54 & 0.57 & 0.08 \\
+    \TabIndent Std.\ dev., lagged & 4.87 & 0.698 & 0.549 & 6 & 0.27 & 0.40 & 0.12 \\
+\midrule
+    \TabGroup{8}{30Y}
+    \TabIndent Variance, contemporaneous & 4.74 & 0.422 & 0.482 & 5 & 0.04 & 0.85 & 0.17 \\
+    \TabIndent Std.\ dev., contemporaneous & 4.65 & 0.280 & 0.326 & 4 & 0.18 & 0.85 & 0.25 \\
+    \TabIndent Variance, lagged & 5.07 & 0.819 & 0.417 & 5 & 0.31 & 0.77 & 0.12 \\
+    \TabIndent Std.\ dev., lagged & 4.94 & 0.856 & 0.469 & 5 & 0.12 & 0.80 & 0.08 \\
+    \bottomrule
+  \end{tabular*}
+  \begin{TabNote}
+  Forecasts cover 2001--2019 (4,513 dates), each estimated on the previous 4,000 days. Viol. is the violation rate of the 5\% bond Value-at-Risk, and $p_{\mathrm{UC}}$ and $p_{\mathrm{CC}}$ are unconditional and conditional coverage $p$-values, in bold below 0.05. Tail cells counts the six tail quantiles passing both tests. The calibration gap is the mean absolute hit-rate deviation in percentage points over 1--10\%, 15--85\% and 90--99\%. Std.\ dev.\ is standard deviation.
+  \end{TabNote}
+\end{table}

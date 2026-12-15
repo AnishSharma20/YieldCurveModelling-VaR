@@ -1,0 +1,34 @@
+\begin{table}[H]
+  \TabSetup
+  \caption{EWMA98 with three and six principal components}
+  \label{tab:pca_tick_loss}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l r c r r r@{}}
+    \TabPanel{6}{Panel A: all maturities}
+    \toprule
+    Model & rTL & MCS & UC/CC/DQ & Pass & Cross (\%) \\
+    \midrule
+    EWMA98-3 & 1.0000 &  & 4/13/25 & 15 & 5.60 \\
+    EWMA98-6 & 0.9977\sig & \inmcs & 8/16/23 & 13 & 16.44 \\
+    \bottomrule
+  \end{tabular*}
+
+  \bigskip
+
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l rrr rrr r@{}}
+    \TabPanel{8}{Panel B: EWMA98-6 against EWMA98 by tail quantile}
+    \toprule
+    & \multicolumn{3}{c}{Lower tail} & \multicolumn{3}{c}{Upper tail} & \\
+    \cmidrule(lr){2-4}\cmidrule(lr){5-7}
+    Maturity & 1\% & 2.5\% & 5\% & 95\% & 97.5\% & 99\% & Pooled \\
+    \midrule
+    3M & 0.9934 & 0.9701 & 0.9641 & 0.9459\sig & 0.9418\sig & 0.9727 & 0.9601\sig \\
+    1Y & 1.0164 & 0.9952 & 0.9944 & 0.9777 & 0.9724 & 0.9560\sig & 0.9854 \\
+    5Y & 1.0303 & 1.0155 & 1.0087 & 1.0020 & 1.0062 & 1.0209 & 1.0104\sig \\
+    10Y & 1.0449 & 1.0195\sig & 1.0087\sig & 1.0078 & 1.0088 & 1.0209 & 1.0142\sig \\
+    30Y & 1.0354 & 1.0192 & 1.0115 & 0.9997 & 1.0072 & 0.9992 & 1.0101 \\
+    \bottomrule
+  \end{tabular*}
+  \begin{TabNote}
+  Forecasts cover 2001--2025 (6,023 dates). rTL is tick loss over the 23 quantiles relative to EWMA98, averaged over maturities in Panel A. UC/CC/DQ count unconditional coverage, conditional coverage and dynamic quantile rejections at 5\% in the 30 tail cells, Pass counts cells where neither UC nor CC rejects, and Cross is the share of dates with crossing quantiles. $^{*}$ marks a Diebold--Mariano $p<0.05$, in Panel B Holm-adjusted over the six tail quantiles except Pooled, and \checkmark{} the 90\% model confidence set.
+  \end{TabNote}
+\end{table}

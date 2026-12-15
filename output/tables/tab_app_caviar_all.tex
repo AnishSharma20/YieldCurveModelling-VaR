@@ -1,0 +1,31 @@
+\begin{table}[H]
+  \TabSetup
+  \caption{CAViaR against each PCA--QREG specification}
+  \label{tab:app-caviar-all}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l r rr rr@{}}
+    \toprule
+    & & \multicolumn{2}{c}{CAViaR-SAV} & \multicolumn{2}{c}{CAViaR-AS} \\
+    \cmidrule(lr){3-4}\cmidrule(l){5-6}
+    Specification & vs EWMA98 & rTL & $p$ & rTL & $p$ \\
+    \midrule
+    EWMA98 & 1.0000 & 0.9784 & $<$0.001 & 0.9746 & $<$0.001 \\
+    \TabGroup{6}{Univariate models}
+    \TabIndent EWMA94 & 0.9970 & 0.9814 & $<$0.001 & 0.9776 & $<$0.001 \\
+    \TabIndent GJR-GARCH & 0.9973 & 0.9810 & $<$0.001 & 0.9773 & $<$0.001 \\
+    \TabIndent EGARCH & 0.9981 & 0.9804 & $<$0.001 & 0.9766 & $<$0.001 \\
+    \TabIndent Component GARCH & 0.9965 & 0.9818 & $<$0.001 & 0.9781 & $<$0.001 \\
+    \TabGroup{6}{Multivariate models}
+    \TabIndent BEKK & 1.0070 & 0.9721 & $<$0.001 & 0.9684 & $<$0.001 \\
+    \TabIndent DCC-GARCH & 0.9976 & 0.9808 & $<$0.001 & 0.9770 & $<$0.001 \\
+    \TabIndent GO-GARCH & 0.9916 & 0.9866 & $<$0.001 & 0.9828 & $<$0.001 \\
+    \TabGroup{6}{Correlation regressors, six components and combination}
+    \TabIndent EWMA98-C & 0.9939 & 0.9843 & $<$0.001 & 0.9805 & $<$0.001 \\
+    \TabIndent EWMA94-C & 0.9893 & 0.9889 & $<$0.001 & 0.9851 & $<$0.001 \\
+    \TabIndent EWMA98-6 & 0.9977 & 0.9806 & $<$0.001 & 0.9767 & $<$0.001 \\
+    \TabIndent COMB-ALL & 0.9905 & 0.9877 & $<$0.001 & 0.9839 & $<$0.001 \\
+    \bottomrule
+  \end{tabular*}
+  \begin{TabNote}
+  2001--2025, 6,023 dates. rTL as in Table~\ref{tab:vol-model-screen}. vs EWMA98 gives the specification against EWMA98, and the CAViaR columns give CAViaR against the specification with the Diebold--Mariano $p$ Holm-adjusted over the 12 specifications. Standard GARCH is omitted, since its regressors are those of DCC-GARCH. Missing forecasts on one or two days (DCC-GARCH) are carried forward.
+  \end{TabNote}
+\end{table}

@@ -1,0 +1,29 @@
+\begin{table}[H]
+  \TabSetup
+  \caption{Excess violations by maturity, 2001--2025}
+  \label{tab:app-comb-maturity}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l rrrrr r@{}}
+    \toprule
+    Model & 3M & 1Y & 5Y & 10Y & 30Y & All \\
+    \midrule
+    \TabGroup{7}{Log-yield changes}
+    \TabIndent EWMA98 & $0.24$ & $-0.27$ & $-0.17$ & $-0.01$ & $0.10$ & $-0.02$ \\
+    \TabIndent EWMA94 & $0.33$ & $-0.16$ & $-0.04$ & $0.27$ & $0.21$ & $0.12$ \\
+    \TabIndent GO-GARCH & $0.57$ & $-0.11$ & $-0.10$ & $0.20$ & $0.12$ & $0.14$ \\
+    \TabIndent EWMA98-C & $0.29$ & $0.55$ & $0.34$ & $0.16$ & $0.06$ & $0.28$ \\
+    \TabIndent EWMA94-C & $0.23$ & $0.26$ & $0.31$ & $0.28$ & $0.07$ & $0.23$ \\
+    \TabIndent COMB-ALL & $-0.01$ & $-0.36$ & $-0.06$ & $0.09$ & $0.03$ & $-0.06$ \\
+    \midrule
+    \TabGroup{7}{Basis-point changes}
+    \TabIndent EWMA98 & $-0.87$ & $-0.78$ & $-0.33$ & $-0.13$ & $0.11$ & $-0.40$ \\
+    \TabIndent EWMA94 & $-0.85$ & $-0.82$ & $-0.41$ & $-0.17$ & $0.02$ & $-0.44$ \\
+    \TabIndent GO-GARCH & $-0.40$ & $-0.66$ & $-0.28$ & $-0.27$ & $-0.27$ & $-0.37$ \\
+    \TabIndent EWMA98-C & $0.38$ & $0.23$ & $0.09$ & $-0.02$ & $-0.10$ & $0.11$ \\
+    \TabIndent EWMA94-C & $0.36$ & $0.10$ & $-0.05$ & $-0.15$ & $-0.26$ & 0.00 \\
+    \TabIndent COMB-ALL & $-0.92$ & $-0.91$ & $-0.29$ & $-0.17$ & $-0.22$ & $-0.50$ \\
+    \bottomrule
+  \end{tabular*}
+  \begin{TabNote}
+  Excess violations as in Table~\ref{tab:app-comb-split}, averaged over the six tail quantiles at each maturity. Basis-point changes as in Table~\ref{tab:app-bp-maturity}. Columns may not add up because of rounding.
+  \end{TabNote}
+\end{table}

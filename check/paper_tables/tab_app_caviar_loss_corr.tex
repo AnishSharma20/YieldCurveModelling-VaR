@@ -1,0 +1,30 @@
+\begin{table}[H]
+  \TabSetup
+  \caption{Daily tick-loss correlations of CAViaR and the COMB-ALL members}
+  \label{tab:app-caviar-loss-corr}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l cc rr r@{}}
+    \toprule
+    & \multicolumn{2}{c}{CAViaR with members} & \multicolumn{2}{c}{Member pairs} & SAV with \\
+    \cmidrule(lr){2-3}\cmidrule(lr){4-5}
+    Loss series & SAV & AS & Mean & Min & AS \\
+    \midrule
+    \TabGroup{6}{2001--2025, 6,023 dates}
+    \TabIndent 3M & 0.984--0.987 & 0.974--0.975 & 0.997 & 0.993 & 0.988 \\
+    \TabIndent 1Y & 0.990--0.996 & 0.985--0.991 & 0.994 & 0.990 & 0.995 \\
+    \TabIndent 5Y & 0.996--0.997 & 0.995--0.996 & 0.997 & 0.995 & 0.999 \\
+    \TabIndent 10Y & 0.995--0.998 & 0.994--0.997 & 0.998 & 0.995 & 0.999 \\
+    \TabIndent 30Y & 0.995--0.998 & 0.994--0.996 & 0.997 & 0.994 & 0.998 \\
+    \TabIndent 3M, lower tail & 0.784--0.830 & 0.767--0.822 & 0.946 & 0.869 & 0.974 \\
+    \TabGroup{6}{2001--2019, 4,513 dates}
+    \TabIndent 3M & 0.986--0.988 & 0.977--0.979 & 0.997 & 0.993 & 0.991 \\
+    \TabIndent 1Y & 0.988--0.997 & 0.984--0.993 & 0.993 & 0.987 & 0.996 \\
+    \TabIndent 5Y & 0.996--0.997 & 0.995--0.996 & 0.997 & 0.994 & 0.999 \\
+    \TabIndent 10Y & 0.995--0.997 & 0.994--0.996 & 0.998 & 0.996 & 0.999 \\
+    \TabIndent 30Y & 0.994--0.997 & 0.992--0.994 & 0.997 & 0.994 & 0.997 \\
+    \TabIndent 3M, lower tail & 0.776--0.841 & 0.756--0.826 & 0.944 & 0.858 & 0.965 \\
+    \bottomrule
+  \end{tabular*}
+  \begin{TabNote}
+   Forecasts cover 2001--2025 (6,023 dates) and 2001--2019 (4,513 dates). Pearson correlations of daily tick losses summed over the 23 quantiles at each maturity, or over the 1, 2.5 and 5\% quantiles at 3M. CAViaR with members gives the lowest and highest correlation with the five members of COMB-ALL, and Member pairs the mean and minimum over their ten pairs.
+  \end{TabNote}
+\end{table}

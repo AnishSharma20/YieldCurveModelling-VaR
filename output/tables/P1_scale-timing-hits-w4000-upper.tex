@@ -1,0 +1,50 @@
+\begin{table}[H]
+  \TabSetup
+  \caption{EWMA hit rates by regressor specification at quantiles 55--99\%}
+  \label{table:p1-scale-timing-hits-w4000-upper}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l r r r r r r r r r r r @{}}
+    \toprule
+ & \multicolumn{11}{c}{Quantile (\%)} \\
+\cmidrule(lr){2-12}
+    Maturity & 55 & 60 & 65 & 70 & 75 & 80 & 85 & 90 & 95 & 97.5 & 99 \\
+    \midrule
+    \TabGroup{12}{Published in \citet{pimentel2022}, EWMA with variance regressors}
+    \TabIndent 3M & 53.4 & 58.2 & 62.6 & 67.7 & 73.0 & 78.2 & 83.4 & 88.8 & \textbf{94.0}$^{\dagger}$ & \textbf{96.9}$^{\dagger}$ & \textbf{98.4}$^{\dagger}$ \\
+    \TabIndent 1Y & 54.1 & 59.6 & 65.4 & 70.9 & 76.2 & 81.3 & 86.1 & 91.1 & \textbf{95.7} & 97.6 & 99.0 \\
+    \TabIndent 5Y & 54.8 & 60.2 & 65.1 & 70.0 & 75.2 & 80.9 & 85.9 & 90.5 & 94.9 & 97.8 & 98.9 \\
+    \TabIndent 10Y & 55.8 & 61.0 & 65.6 & 70.5 & 74.9 & 80.4 & 85.5 & 90.3 & 95.1 & 97.2 & 98.9 \\
+    \TabIndent 30Y & 56.5 & 60.9 & 66.2 & 71.2 & 76.2 & 80.5 & 86.1 & 90.1 & 95.3 & 97.4 & 98.8 \\
+\midrule
+    \TabGroup{12}{Variance, contemporaneous timing (replication)}
+    \TabIndent 3M & \textbf{53.3}$^{\dagger}$ & \textbf{58.1}$^{\dagger}$ & \textbf{62.5}$^{\dagger}$ & \textbf{67.6}$^{\dagger}$ & \textbf{72.8}$^{\dagger}$ & \textbf{78.2}$^{\dagger}$ & \textbf{83.2}$^{\dagger}$ & \textbf{88.8}$^{\dagger}$ & \textbf{94.0}$^{\dagger}$ & \textbf{96.9}$^{\dagger}$ & \textbf{98.4}$^{\dagger}$ \\
+    \TabIndent 1Y & 54.0$^{\dagger}$ & 59.6$^{\dagger}$ & 65.2$^{\dagger}$ & 70.8 & 76.2 & \textbf{81.4} & \textbf{86.1} & \textbf{91.0}$^{\dagger}$ & \textbf{95.6} & 97.7 & 99.0 \\
+    \TabIndent 5Y & 54.8 & 60.0 & 65.1$^{\dagger}$ & 70.0 & 75.2 & 80.8 & 85.8 & 90.4 & 94.8 & 97.8 & 98.9 \\
+    \TabIndent 10Y & 55.7$^{\dagger}$ & 60.9$^{\dagger}$ & 65.6 & 70.5 & 74.9 & 80.4 & 85.4 & 90.2 & 95.0 & 97.2 & 98.9 \\
+    \TabIndent 30Y & \textbf{56.5}$^{\dagger}$ & 60.9 & 66.2 & 71.0 & 76.1 & 80.4 & \textbf{86.1} & 90.1 & 95.3 & 97.4 & 98.8 \\
+\midrule
+    \TabGroup{12}{Standard deviation, contemporaneous timing}
+    \TabIndent 3M & 53.7$^{\dagger}$ & \textbf{58.2}$^{\dagger}$ & \textbf{62.4}$^{\dagger}$ & \textbf{67.4}$^{\dagger}$ & \textbf{72.7}$^{\dagger}$ & \textbf{78.0}$^{\dagger}$ & \textbf{83.1}$^{\dagger}$ & \textbf{88.7}$^{\dagger}$ & 94.4$^{\dagger}$ & 97.1$^{\dagger}$ & \textbf{98.6}$^{\dagger}$ \\
+    \TabIndent 1Y & 54.5$^{\dagger}$ & 59.8$^{\dagger}$ & 65.6$^{\dagger}$ & \textbf{71.4}$^{\dagger}$ & \textbf{76.5}$^{\dagger}$ & \textbf{81.7}$^{\dagger}$ & \textbf{86.4}$^{\dagger}$ & \textbf{91.1}$^{\dagger}$ & 95.5 & 97.7 & 99.0 \\
+    \TabIndent 5Y & 54.7 & 60.0 & 65.4$^{\dagger}$ & 70.5 & 75.8 & \textbf{81.5}$^{\dagger}$ & \textbf{86.4}$^{\dagger}$ & 90.8 & 95.1 & 97.8 & 99.0 \\
+    \TabIndent 10Y & 55.8$^{\dagger}$ & 61.2$^{\dagger}$ & 65.5 & 70.7 & 75.2 & 80.8 & 86.0 & 90.6 & 95.3 & 97.4 & 99.0 \\
+    \TabIndent 30Y & \textbf{56.6}$^{\dagger}$ & 60.9 & 66.3 & 70.9 & 76.0 & 80.9 & 85.9 & 90.4 & 95.3 & 97.7 & 98.9 \\
+\midrule
+    \TabGroup{12}{Variance, lagged timing}
+    \TabIndent 3M & \textbf{53.3}$^{\dagger}$ & \textbf{57.9}$^{\dagger}$ & \textbf{62.4}$^{\dagger}$ & \textbf{67.3}$^{\dagger}$ & \textbf{72.6}$^{\dagger}$ & \textbf{78.0}$^{\dagger}$ & \textbf{83.0}$^{\dagger}$ & \textbf{88.6}$^{\dagger}$ & \textbf{93.9}$^{\dagger}$ & \textbf{96.8}$^{\dagger}$ & \textbf{98.5}$^{\dagger}$ \\
+    \TabIndent 1Y & 53.9$^{\dagger}$ & 59.2$^{\dagger}$ & 64.9$^{\dagger}$ & 70.4 & 75.8 & 81.1 & 85.8 & \textbf{91.0}$^{\dagger}$ & 95.5 & 97.8 & 99.0 \\
+    \TabIndent 5Y & 54.5$^{\dagger}$ & 59.7 & 64.3$^{\dagger}$ & 69.2 & 74.4 & 80.2 & 85.3 & 90.3 & 94.9 & 97.9 & 99.0 \\
+    \TabIndent 10Y & 55.5$^{\dagger}$ & 60.5$^{\dagger}$ & 65.0 & 69.8 & 74.2 & 79.5 & 85.1 & 89.9 & 94.9 & 97.3 & 99.0 \\
+    \TabIndent 30Y & 56.1 & 60.5 & 65.7 & 70.4 & 75.0 & 79.9 & 85.1 & 89.8 & 94.9 & 97.4 & 98.9 \\
+\midrule
+    \TabGroup{12}{Standard deviation, lagged timing}
+    \TabIndent 3M & 53.6$^{\dagger}$ & \textbf{58.1}$^{\dagger}$ & \textbf{62.3}$^{\dagger}$ & \textbf{67.1}$^{\dagger}$ & \textbf{72.7}$^{\dagger}$ & \textbf{77.8}$^{\dagger}$ & \textbf{83.0}$^{\dagger}$ & \textbf{88.5}$^{\dagger}$ & \textbf{94.2}$^{\dagger}$ & \textbf{97.0}$^{\dagger}$ & \textbf{98.6}$^{\dagger}$ \\
+    \TabIndent 1Y & 54.3$^{\dagger}$ & 59.5$^{\dagger}$ & 65.2 & 70.8 & 76.0 & \textbf{81.6}$^{\dagger}$ & 86.0 & \textbf{90.9}$^{\dagger}$ & 95.5 & 97.8 & 99.1 \\
+    \TabIndent 5Y & 54.4 & 59.8 & 65.0$^{\dagger}$ & 69.9 & 75.2 & 80.8 & 86.0 & \textbf{90.9} & 95.0 & 97.9 & 99.1 \\
+    \TabIndent 10Y & 55.7$^{\dagger}$ & 60.8$^{\dagger}$ & 65.2 & 70.0 & 74.5 & 80.3 & 85.6 & 90.3 & 95.1 & 97.5 & 99.0 \\
+    \TabIndent 30Y & 56.2 & 60.6 & 65.9 & 70.5 & 75.5 & 80.3 & 85.2 & 90.1 & 95.1 & 97.5 & 98.8 \\
+    \bottomrule
+  \end{tabular*}
+  \begin{TabNote}
+  Hit rates and marks as in Table~\ref{table:p1-scale-timing-hits-w4000-lower}.
+  \end{TabNote}
+\end{table}

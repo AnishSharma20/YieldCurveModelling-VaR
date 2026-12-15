@@ -1,0 +1,29 @@
+\begin{table}[H]
+  \TabSetup
+\caption{Correlation models and COMB-ALL with sorted quantiles}
+\label{tab:app-rearrange}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l l rr r r@{}}
+\toprule
+Comparison & Quantiles & Ratio & $p$ & UC/CC & Cross (\%) \\
+\midrule
+\TabGroup{6}{2001--2025}
+    \TabIndent EWMA98-C against EWMA98 & raw & 0.9939 & $<$0.001 & 13/17 & 15.57 \\
+ & sorted & 0.9939 & $<$0.001 & 13/17 & 0.00 \\
+    \TabIndent EWMA94-C against EWMA94 & raw & 0.9923 & $<$0.001 & 8/14 & 10.24 \\
+ & sorted & 0.9923 & $<$0.001 & 8/14 & 0.00 \\
+    \TabIndent COMB-ALL against EWMA98 & raw & 0.9905 & $<$0.001 & 3/11 & 0.23 \\
+ & sorted & 0.9905 & $<$0.001 & 3/11 & 0.00 \\
+\midrule
+\TabGroup{6}{2001--2019}
+    \TabIndent EWMA98-C against EWMA98 & raw & 0.9946 & $<$0.001 & 12/15 & 13.38 \\
+ & sorted & 0.9946 & $<$0.001 & 12/15 & 0.00 \\
+    \TabIndent EWMA94-C against EWMA94 & raw & 0.9933 & $<$0.001 & 8/9 & 8.84 \\
+ & sorted & 0.9933 & $<$0.001 & 8/9 & 0.00 \\
+    \TabIndent COMB-ALL against EWMA98 & raw & 0.9919 & $<$0.001 & 3/5 & 0.16 \\
+ & sorted & 0.9919 & $<$0.001 & 3/5 & 0.00 \\
+\bottomrule
+\end{tabular*}
+\begin{TabNote}
+  Ratio is the tick loss of the first model over the 23 quantiles relative to the second, with an unadjusted Diebold--Mariano $p$-value. Sorting orders each day's quantiles at each maturity \citep{chernozhukov2010}. UC/CC count unconditional and conditional coverage rejections at 5\% among the 30 tail cells for the first model, and Cross is the share of dates with a quantile crossing at any maturity.
+  \end{TabNote}
+\end{table}

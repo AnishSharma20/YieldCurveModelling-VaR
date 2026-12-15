@@ -1,0 +1,45 @@
+\begin{table}[H]
+  \TabSetup
+  \caption{Accuracy, calibration and ordering of the volatility models}
+  \label{tab:vol-model-screen}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l r c r r r@{}}
+    \TabPanel{6}{Panel A: all maturities}
+    \toprule
+    Model & rTL & MCS & UC/CC/DQ & Pass & Cross (\%) \\
+    \midrule
+    EWMA98 & 1.0000 &  & 4/13/25 & 15 & 5.60 \\
+    \TabGroup{6}{Univariate models}
+    \TabIndent EWMA94 & 0.9970 &  & 4/11/19 & 18 & 4.03 \\
+    \TabIndent GJR-GARCH & 0.9973 &  & 4/10/18 & 19 & 5.50 \\
+    \TabIndent EGARCH & 0.9981 &  & 7/13/22 & 15 & 5.89 \\
+    \TabIndent Component GARCH & 0.9965 &  & 6/8/16 & 21 & 4.70 \\
+    \TabGroup{6}{Multivariate models}
+    \TabIndent BEKK & 1.0070\sig &  & 18/20/26 & 9 & 3.92 \\
+    \TabIndent DCC-GARCH & 0.9976 &  & 5/12/18 & 17 & 4.20 \\
+    \TabIndent GO-GARCH & 0.9916\sig & \inmcs & 9/13/20 & 14 & 12.40 \\
+    \bottomrule
+  \end{tabular*}
+
+  \bigskip
+
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l rrrrr@{}}
+    \TabPanel{6}{Panel B: by maturity}
+    \toprule
+    Model & 3M & 1Y & 5Y & 10Y & 30Y \\
+    \midrule
+    EWMA98 & 1.0000 & 1.0000 & 1.0000 & 1.0000 & 1.0000 \\
+    \TabGroup{6}{Univariate models}
+    \TabIndent EWMA94 & 0.9959 & 1.0019 & 0.9961 & 0.9960 & 0.9951 \\
+    \TabIndent GJR-GARCH & 0.9951 & 1.0047 & 0.9961 & 0.9957 & 0.9951 \\
+    \TabIndent EGARCH & 0.9980 & 1.0060 & 0.9955 & 0.9957 & 0.9952 \\
+    \TabIndent Component GARCH & 0.9942 & 1.0023 & 0.9958 & 0.9956 & 0.9947 \\
+    \TabGroup{6}{Multivariate models}
+    \TabIndent BEKK & 1.0297\sig & 1.0142\sig & 0.9969 & 0.9988 & 0.9952 \\
+    \TabIndent DCC-GARCH & 0.9951 & 1.0047 & 0.9965 & 0.9963 & 0.9955 \\
+    \TabIndent GO-GARCH & 0.9767\sig & 0.9919 & 0.9969 & 0.9970 & 0.9953 \\
+    \bottomrule
+  \end{tabular*}
+  \begin{TabNote}
+  Forecasts cover 2001--2025 (6,023 dates). rTL is tick loss over the 23 quantiles relative to EWMA98, averaged over maturities in Panel A. UC/CC/DQ count unconditional coverage, conditional coverage and dynamic quantile rejections at 5\% in the 30 tail cells, Pass counts cells where neither UC nor CC rejects, and Cross is the share of dates with crossing quantiles. $^{*}$ marks a Diebold--Mariano $p<0.05$ against EWMA98, Holm-adjusted over the models in the table, and \checkmark{} the 90\% model confidence set. Standard GARCH is omitted because its regressors equal those of DCC-GARCH.
+  \end{TabNote}
+\end{table}

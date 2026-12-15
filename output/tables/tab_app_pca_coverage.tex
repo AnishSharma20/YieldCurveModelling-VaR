@@ -1,0 +1,23 @@
+\begin{table}[H]
+  \TabSetup
+  \caption{Coverage and crossing by maturity for EWMA98 and EWMA98-6}
+  \label{tab:pca_coverage}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l rr rr@{}}
+    \toprule
+    & \multicolumn{2}{c}{EWMA98} & \multicolumn{2}{c}{EWMA98-6} \\
+    \cmidrule(lr){2-3}\cmidrule(l){4-5}
+    Maturity & UC/CC & Cross (\%) & UC/CC & Cross (\%) \\
+    \midrule
+    3M & 2/6 & 0.83 & 3/5 & 7.02 \\
+    1Y & 1/3 & 0.00 & 2/5 & 1.79 \\
+    5Y & 1/1 & 0.05 & 2/3 & 3.70 \\
+    10Y & 0/0 & 1.16 & 0/1 & 1.94 \\
+    30Y & 0/3 & 1.54 & 1/2 & 1.33 \\
+    \midrule
+    All maturities & 4/13 & 0.72 & 8/16 & 3.16 \\
+    \bottomrule
+  \end{tabular*}
+  \begin{TabNote}
+  Forecasts cover 2001--2025 (6,023 dates). UC/CC count unconditional and conditional coverage rejections at 5\% among the six tail quantiles at each maturity. Cross is the share of dates on which two adjacent tail-quantile forecasts are strictly reversed, and All maturities pools the 30,115 maturity--date curves. This differs from the 23-quantile crossing rate in Table~\ref{tab:pca_tick_loss}.
+  \end{TabNote}
+\end{table}

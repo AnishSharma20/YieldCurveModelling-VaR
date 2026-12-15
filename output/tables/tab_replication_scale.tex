@@ -1,0 +1,24 @@
+\begin{table}[H]
+  \TabSetup
+  \caption{Regressor timing and scale in the EWMA benchmark}
+  \label{tab:results-replication-scale}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}ll rrrr@{}}
+    \toprule
+    Timing & Regressor & rTL & UC/CC/DQ & Pass & Cross (\%) \\
+    \midrule
+    \TabGroup{6}{2001--2019, 4,513 forecast dates}
+    \TabIndent Contemporaneous & Variance & 1.0000 & 9/10/27 & 18 & 7.20 \\
+     & Standard deviation & 0.9953 & 3/9/27 & 20 & 2.55 \\
+    \TabIndent Lagged & Variance & 0.9987 & 8/10/24 & 19 & 7.42 \\
+     & Standard deviation & 0.9950 & 4/8/24 & 22 & 3.79 \\
+    \TabGroup{6}{2001--2025, 6,023 forecast dates}
+    \TabIndent Contemporaneous & Variance & 1.0000 & 4/12/25 & 18 & 6.51 \\
+     & Standard deviation & 0.9901 & 6/11/25 & 17 & 5.18 \\
+    \TabIndent Lagged & Variance & 0.9978 & 6/15/24 & 15 & 6.26 \\
+     & Standard deviation & 0.9896 & 4/13/25 & 15 & 5.60 \\
+    \bottomrule
+  \end{tabular*}
+  \begin{TabNote}
+  rTL is tick loss over the 23 quantiles relative to contemporaneous variances in the same sample, averaged over maturities. UC/CC/DQ count unconditional coverage, conditional coverage and dynamic quantile rejections at 5\% in the 30 tail cells, Pass counts cells where neither UC nor CC rejects, and Cross is the share of dates with crossing quantiles.
+  \end{TabNote}
+\end{table}

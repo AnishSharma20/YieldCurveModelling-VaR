@@ -1,0 +1,32 @@
+\begin{table}[H]
+  \TabSetup
+\caption{Lookback of Historical Simulation at the 95\% portfolio Value-at-Risk}
+\label{tab:app-hs-sweep}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}r rrr r l@{}}
+\toprule
+$h$ & Viol. (\%) & $p_{\mathrm{UC}}$ & $p_{\mathrm{CC}}$ & Loss & Result \\
+\midrule
+63 & 6.24 & $<$0.001 & $<$0.001 & 5.382 & fail \\
+125 & 5.67 & 0.007 & 0.015 & 5.327 & fail \\
+200 & 5.60 & 0.016 & 0.011 & 5.337 & fail \\
+250 & 5.38 & 0.119 & 0.056 & 5.352 & pass \\
+300 & 5.38 & 0.119 & 0.038 & 5.355 & fail \\
+350 & 5.42 & 0.087 & 0.023 & 5.369 & fail \\
+450 & 5.28 & 0.247 & 0.027 & 5.377 & fail \\
+500 & 5.32 & 0.191 & 0.006 & 5.374 & fail \\
+550 & 5.25 & 0.314 & 0.027 & 5.375 & fail \\
+600 & 5.21 & 0.393 & 0.015 & 5.392 & fail \\
+650 & 5.38 & 0.119 & 0.003 & 5.399 & fail \\
+700 & 5.36 & 0.145 & 0.006 & 5.400 & fail \\
+750 & 5.37 & 0.131 & 0.006 & 5.412 & fail \\
+1,000 & 5.47 & 0.056 & 0.002 & 5.458 & fail \\
+1,500 & 5.26 & 0.291 & 0.002 & 5.452 & fail \\
+2,000 & 5.13 & 0.582 & $<$0.001 & 5.446 & fail \\
+\midrule
+4,000 & 4.81 & 0.507 & 0.002 & 5.421 & fail \\
+\bottomrule
+\end{tabular*}
+\begin{TabNote}
+  Forecasts cover 1993--2025 (8,024 dates) for lookbacks up to $h=2{,}000$ and 2001--2025 (6,023 dates) for $h=4{,}000$. Viol. is the violation rate and Loss the mean tick loss ($\times 10^{-4}$). $p_{\mathrm{UC}}$ and $p_{\mathrm{CC}}$ are unconditional and conditional coverage $p$-values, and a lookback passes when both exceed 0.05.
+  \end{TabNote}
+\end{table}

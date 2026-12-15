@@ -1,0 +1,43 @@
+\begin{table}[H]
+  \TabSetup
+\caption{Hit rates with and without correlations at quantiles 55--99\%}
+\label{tab:app-corr-hits-upper}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l r r r r r r r r r r r@{}}
+\toprule
+ & \multicolumn{11}{c}{Quantile (\%)} \\
+\cmidrule(lr){2-12}
+Maturity & 55 & 60 & 65 & 70 & 75 & 80 & 85 & 90 & 95 & 97.5 & 99 \\
+\midrule
+\TabGroup{12}{EWMA98}
+    \TabIndent 3M & 55.3$^{\dagger}$ & 60.6$^{\dagger}$ & 65.4$^{\dagger}$ & 70.4 & 75.9$^{\dagger}$ & 80.7 & 85.4 & 90.2$^{\dagger}$ & 95.1$^{\dagger}$ & 97.4$^{\dagger}$ & \textbf{98.7}$^{\dagger}$ \\
+    \TabIndent 1Y & 55.3$^{\dagger}$ & 61.0$^{\dagger}$ & \textbf{66.8}$^{\dagger}$ & \textbf{72.1}$^{\dagger}$ & \textbf{77.4}$^{\dagger}$ & \textbf{82.5}$^{\dagger}$ & \textbf{86.8}$^{\dagger}$ & \textbf{91.3}$^{\dagger}$ & \textbf{95.6} & 97.8 & 99.1 \\
+    \TabIndent 5Y & 54.5 & 60.0 & 65.3$^{\dagger}$ & 70.4 & 75.8 & \textbf{81.3}$^{\dagger}$ & \textbf{86.4}$^{\dagger}$ & \textbf{91.3}$^{\dagger}$ & 95.4 & \textbf{98.0} & 99.1 \\
+    \TabIndent 10Y & 55.0$^{\dagger}$ & 59.9 & 64.6 & 69.5 & 74.3 & 80.0 & 85.4 & 90.2 & 95.1 & 97.5 & 99.1 \\
+    \TabIndent 30Y & 55.1 & 59.6 & 64.7 & 69.6 & 74.8 & 79.9 & 84.7 & 89.9 & 95.1 & 97.4 & 98.9 \\
+\midrule
+\TabGroup{12}{EWMA94}
+    \TabIndent 3M & 55.1$^{\dagger}$ & 60.6$^{\dagger}$ & 65.4 & 70.2 & 75.5 & 80.3 & 85.2 & 90.0 & 94.5 & 97.2$^{\dagger}$ & 98.9 \\
+    \TabIndent 1Y & 55.0$^{\dagger}$ & 60.8$^{\dagger}$ & \textbf{66.3}$^{\dagger}$ & \textbf{71.9}$^{\dagger}$ & \textbf{77.1}$^{\dagger}$ & \textbf{82.1}$^{\dagger}$ & \textbf{86.5}$^{\dagger}$ & \textbf{90.8}$^{\dagger}$ & 95.3$^{\dagger}$ & 97.5 & 99.0 \\
+    \TabIndent 5Y & 54.4$^{\dagger}$ & 59.8$^{\dagger}$ & 64.8$^{\dagger}$ & 70.0 & 75.5 & 80.9 & 85.8 & 90.5 & 95.4 & 97.6 & 99.1 \\
+    \TabIndent 10Y & 54.9$^{\dagger}$ & 59.7$^{\dagger}$ & 64.4 & 69.0 & \textbf{73.5}$^{\dagger}$ & 79.6 & 84.7 & 89.8 & 94.9 & 97.3 & 98.9 \\
+    \TabIndent 30Y & 54.8 & 59.2 & 64.1 & 69.1 & 74.2 & 79.2 & 84.3 & 89.4 & 94.8 & 97.3 & 98.9 \\
+\midrule
+\TabGroup{12}{EWMA98-C}
+    \TabIndent 3M & \textbf{56.3}$^{\dagger}$ & \textbf{61.5}$^{\dagger}$ & 65.8$^{\dagger}$ & 70.8$^{\dagger}$ & 75.9$^{\dagger}$ & 80.9$^{\dagger}$ & 85.8 & 90.1 & 95.0 & 97.5$^{\dagger}$ & \textbf{98.7}$^{\dagger}$ \\
+    \TabIndent 1Y & \textbf{56.4}$^{\dagger}$ & 60.7$^{\dagger}$ & 65.6$^{\dagger}$ & 70.9$^{\dagger}$ & 75.3$^{\dagger}$ & 80.1 & 84.8 & 89.7 & \textbf{94.4} & 97.1 & \textbf{98.7}$^{\dagger}$ \\
+    \TabIndent 5Y & 54.7 & 60.0 & 64.7$^{\dagger}$ & 69.6 & 74.7 & 80.0 & 85.4 & 90.3 & 95.1 & 97.2 & \textbf{98.7}$^{\dagger}$ \\
+    \TabIndent 10Y & 55.0$^{\dagger}$ & 59.8 & 64.4 & 69.5 & 74.4 & 80.0 & 85.2 & 90.3 & 95.0 & 97.6 & 99.0 \\
+    \TabIndent 30Y & 55.1 & 59.7 & 64.8 & 70.0 & 75.3 & 80.2 & 85.0 & 90.3 & 95.1 & 97.4 & 98.9 \\
+\midrule
+\TabGroup{12}{EWMA94-C}
+    \TabIndent 3M & 55.9$^{\dagger}$ & \textbf{61.4}$^{\dagger}$ & 65.9$^{\dagger}$ & 70.8$^{\dagger}$ & 75.7$^{\dagger}$ & 80.4 & 85.5 & 90.3 & 94.8$^{\dagger}$ & 97.3 & 98.9 \\
+    \TabIndent 1Y & 55.2$^{\dagger}$ & 60.2$^{\dagger}$ & 65.4$^{\dagger}$ & 70.1$^{\dagger}$ & 75.0$^{\dagger}$ & 80.6 & 85.1 & 89.8 & 94.7 & 97.2 & 98.8 \\
+    \TabIndent 5Y & 54.8$^{\dagger}$ & 59.9$^{\dagger}$ & 64.3$^{\dagger}$ & 69.5 & 75.0 & 80.0 & 85.3 & 90.2 & 95.1 & 97.4 & 98.9 \\
+    \TabIndent 10Y & 55.1 & 59.7$^{\dagger}$ & 64.3 & 69.3 & 74.0 & 79.4 & 85.0 & 89.7 & 94.9 & 97.3 & 98.9 \\
+    \TabIndent 30Y & 55.0 & 59.3 & 64.4 & 69.8 & 75.2 & 79.6 & 84.7 & 90.1 & 95.0 & 97.4 & 98.9 \\
+\bottomrule
+\end{tabular*}
+\begin{TabNote}
+  Forecasts cover 2001--2025 (6,023 dates). Hit rates are the percentage of dates on which the log-yield change falls below the forecast quantile. Bold marks an unconditional and $^{\dagger}$ a conditional coverage rejection at 5\%.
+  \end{TabNote}
+\end{table}

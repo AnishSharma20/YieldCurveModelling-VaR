@@ -1,0 +1,40 @@
+\begin{table}[H]
+  \TabSetup
+  \caption{Correlation regressors and COMB-ALL, 2001--2019}
+  \label{tab:app-2019}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l r r c r r r@{}}
+    \TabPanel{7}{Panel A: all maturities}
+    \toprule
+    Model & rTL & $p$ vs COMB-ALL & MCS & UC/CC/DQ & Pass & Cross (\%) \\
+    \midrule
+    EWMA98 & 1.0000 & $<$0.001 &  & 4/8/24 & 22 & 3.79 \\
+    EWMA94 & 0.9983 & $<$0.001 &  & 6/9/18 & 21 & 0.97 \\
+    GO-GARCH & 0.9948\sig & 0.218 & \inmcs & 10/11/18 & 18 & 12.98 \\
+    EWMA98-C & 0.9946\sig & 0.060 & \inmcs & 12/15/25 & 13 & 13.38 \\
+    EWMA94-C & 0.9915\sig & 0.717 & \inmcs & 8/9/19 & 20 & 8.84 \\
+    COMB-ALL & 0.9919\sig & -- & \inmcs & 3/5/18 & 23 & 0.16 \\
+    \bottomrule
+  \end{tabular*}
+
+  \bigskip
+
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l rr rr@{}}
+    \TabPanel{5}{Panel B: COMB-ALL by tail}
+    \toprule
+    & \multicolumn{2}{c}{Lower tail} & \multicolumn{2}{c}{Upper tail} \\
+    \cmidrule(lr){2-3}\cmidrule(l){4-5}
+    Maturity & rTL & Cells (E/C) & rTL & Cells (E/C) \\
+    \midrule
+    3M & 0.9304\sig & 0/0 & 0.9509\sig & 0/2 \\
+    1Y & 0.9374\sig & 3/2 & 0.9429\sig & 3/3 \\
+    5Y & 0.9798\sig & 2/1 & 0.9600\sig & 3/3 \\
+    10Y & 0.9865\sig & 3/3 & 0.9740\sig & 3/3 \\
+    30Y & 0.9737\sig & 2/3 & 0.9731\sig & 3/3 \\
+    \midrule
+    All maturities &  & 10/9 &  & 12/14 \\
+    \bottomrule
+  \end{tabular*}
+  \begin{TabNote}
+  Forecasts cover 2001--2019 (4,513 dates). Panel A has the columns of Table~\ref{tab:comb} and Panel B those of Table~\ref{tab:comb-tail}, with the same tests.
+  \end{TabNote}
+\end{table}

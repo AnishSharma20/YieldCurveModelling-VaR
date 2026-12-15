@@ -1,0 +1,43 @@
+\begin{table}[H]
+  \TabSetup
+  \caption{Hit rates with and without correlations at quantiles 1--50\%}
+  \label{tab:app-corr-hits-lower}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l r r r r r r r r r r r r @{}}
+    \toprule
+ & \multicolumn{12}{c}{Quantile (\%)} \\
+\cmidrule(lr){2-13}
+    Maturity & 1 & 2.5 & 5 & 10 & 15 & 20 & 25 & 30 & 35 & 40 & 45 & 50 \\
+    \midrule
+    \TabGroup{13}{EWMA98}
+    \TabIndent 3M & \textbf{1.5}$^{\dagger}$ & 2.9$^{\dagger}$ & 5.2$^{\dagger}$ & 9.7$^{\dagger}$ & 14.6$^{\dagger}$ & \textbf{18.7}$^{\dagger}$ & \textbf{23.3}$^{\dagger}$ & \textbf{28.1}$^{\dagger}$ & \textbf{32.8}$^{\dagger}$ & \textbf{38.0}$^{\dagger}$ & 43.8$^{\dagger}$ & 49.9$^{\dagger}$ \\
+    \TabIndent 1Y & 0.9$^{\dagger}$ & 2.3$^{\dagger}$ & 4.6$^{\dagger}$ & \textbf{9.0}$^{\dagger}$ & \textbf{13.2}$^{\dagger}$ & \textbf{17.7}$^{\dagger}$ & \textbf{22.6}$^{\dagger}$ & \textbf{27.3}$^{\dagger}$ & \textbf{32.5}$^{\dagger}$ & \textbf{38.1}$^{\dagger}$ & 43.8$^{\dagger}$ & 49.5$^{\dagger}$ \\
+    \TabIndent 5Y & 1.1 & 2.5$^{\dagger}$ & 4.8 & \textbf{9.2}$^{\dagger}$ & \textbf{14.0} & \textbf{18.6}$^{\dagger}$ & \textbf{23.5}$^{\dagger}$ & \textbf{28.5}$^{\dagger}$ & \textbf{33.7}$^{\dagger}$ & 39.1$^{\dagger}$ & 44.3$^{\dagger}$ & 49.6$^{\dagger}$ \\
+    \TabIndent 10Y & 1.1 & 2.5 & 5.0 & 10.3 & 15.1 & 19.8 & 24.8$^{\dagger}$ & 29.5$^{\dagger}$ & 34.8$^{\dagger}$ & 40.0$^{\dagger}$ & 45.1 & 50.0 \\
+    \TabIndent 30Y & 1.1$^{\dagger}$ & 2.7$^{\dagger}$ & 5.3$^{\dagger}$ & 10.5$^{\dagger}$ & \textbf{16.0} & \textbf{21.1}$^{\dagger}$ & 25.7 & 30.8$^{\dagger}$ & 35.5$^{\dagger}$ & 40.2$^{\dagger}$ & 44.7$^{\dagger}$ & 50.0 \\
+\midrule
+    \TabGroup{13}{EWMA94}
+    \TabIndent 3M & \textbf{1.5}$^{\dagger}$ & \textbf{3.0}$^{\dagger}$ & 5.0$^{\dagger}$ & 9.8$^{\dagger}$ & 14.3$^{\dagger}$ & \textbf{18.4}$^{\dagger}$ & \textbf{23.0}$^{\dagger}$ & \textbf{27.8}$^{\dagger}$ & \textbf{32.8}$^{\dagger}$ & \textbf{37.6}$^{\dagger}$ & \textbf{43.2}$^{\dagger}$ & 49.4$^{\dagger}$ \\
+    \TabIndent 1Y & 0.9$^{\dagger}$ & 2.2$^{\dagger}$ & 4.7$^{\dagger}$ & \textbf{9.0}$^{\dagger}$ & \textbf{13.4}$^{\dagger}$ & \textbf{18.3}$^{\dagger}$ & \textbf{22.8}$^{\dagger}$ & \textbf{27.3}$^{\dagger}$ & \textbf{32.7}$^{\dagger}$ & \textbf{38.2}$^{\dagger}$ & \textbf{43.5}$^{\dagger}$ & 49.5$^{\dagger}$ \\
+    \TabIndent 5Y & 1.2 & 2.6 & 5.1 & 9.6 & 14.5 & 19.1$^{\dagger}$ & \textbf{23.8}$^{\dagger}$ & 29.2$^{\dagger}$ & 33.9$^{\dagger}$ & 39.4$^{\dagger}$ & 44.3$^{\dagger}$ & 49.6$^{\dagger}$ \\
+    \TabIndent 10Y & \textbf{1.3}$^{\dagger}$ & 2.8 & \textbf{5.6} & 10.7 & 15.7 & 20.5 & 25.6$^{\dagger}$ & 30.0$^{\dagger}$ & 35.3$^{\dagger}$ & 40.4$^{\dagger}$ & 45.2 & 50.0 \\
+    \TabIndent 30Y & 1.1 & 2.8$^{\dagger}$ & 5.3$^{\dagger}$ & 10.6 & \textbf{16.1}$^{\dagger}$ & \textbf{21.3}$^{\dagger}$ & 25.9$^{\dagger}$ & 30.7$^{\dagger}$ & 35.7$^{\dagger}$ & 40.3$^{\dagger}$ & 44.9$^{\dagger}$ & 49.8 \\
+\midrule
+    \TabGroup{13}{EWMA98-C}
+    \TabIndent 3M & \textbf{1.4}$^{\dagger}$ & \textbf{3.1}$^{\dagger}$ & 5.4$^{\dagger}$ & 10.2$^{\dagger}$ & 14.8$^{\dagger}$ & 19.3$^{\dagger}$ & 24.5 & 29.8 & 34.8 & 40.2 & 45.9$^{\dagger}$ & 51.1$^{\dagger}$ \\
+    \TabIndent 1Y & \textbf{1.6}$^{\dagger}$ & \textbf{3.0}$^{\dagger}$ & \textbf{5.9}$^{\dagger}$ & \textbf{11.2}$^{\dagger}$ & \textbf{16.2}$^{\dagger}$ & \textbf{21.8}$^{\dagger}$ & \textbf{27.1}$^{\dagger}$ & \textbf{31.6}$^{\dagger}$ & \textbf{36.7}$^{\dagger}$ & \textbf{41.7}$^{\dagger}$ & \textbf{46.9}$^{\dagger}$ & \textbf{51.6}$^{\dagger}$ \\
+    \TabIndent 5Y & \textbf{1.4}$^{\dagger}$ & \textbf{2.9}$^{\dagger}$ & \textbf{5.8}$^{\dagger}$ & \textbf{10.8} & 15.4 & 20.4 & 25.3 & 30.3$^{\dagger}$ & 35.0$^{\dagger}$ & 39.9$^{\dagger}$ & 45.3$^{\dagger}$ & 50.4$^{\dagger}$ \\
+    \TabIndent 10Y & \textbf{1.3}$^{\dagger}$ & 2.8 & 5.3 & 10.5 & 15.3 & 20.2 & 25.3$^{\dagger}$ & 30.1$^{\dagger}$ & 35.0$^{\dagger}$ & 40.3$^{\dagger}$ & 45.3 & 50.5 \\
+    \TabIndent 30Y & 1.1$^{\dagger}$ & 2.5$^{\dagger}$ & 5.2$^{\dagger}$ & 9.9 & 15.2 & 20.7 & 25.7$^{\dagger}$ & 30.5$^{\dagger}$ & 35.5$^{\dagger}$ & 40.2$^{\dagger}$ & 45.2$^{\dagger}$ & 50.1 \\
+\midrule
+    \TabGroup{13}{EWMA94-C}
+    \TabIndent 3M & \textbf{1.5}$^{\dagger}$ & \textbf{2.9}$^{\dagger}$ & 4.9$^{\dagger}$ & 9.6$^{\dagger}$ & 14.3$^{\dagger}$ & \textbf{18.5}$^{\dagger}$ & \textbf{23.3}$^{\dagger}$ & \textbf{28.1}$^{\dagger}$ & \textbf{33.6}$^{\dagger}$ & 39.2$^{\dagger}$ & 44.8$^{\dagger}$ & 50.3$^{\dagger}$ \\
+    \TabIndent 1Y & \textbf{1.3}$^{\dagger}$ & 2.6$^{\dagger}$ & 5.4$^{\dagger}$ & 10.5$^{\dagger}$ & 15.4 & 20.7 & 25.7 & 30.7$^{\dagger}$ & 35.6$^{\dagger}$ & 40.8$^{\dagger}$ & 45.4$^{\dagger}$ & 50.4$^{\dagger}$ \\
+    \TabIndent 5Y & \textbf{1.3}$^{\dagger}$ & \textbf{3.0}$^{\dagger}$ & \textbf{5.8}$^{\dagger}$ & \textbf{10.8} & 15.5 & 20.2$^{\dagger}$ & 24.9$^{\dagger}$ & 30.0$^{\dagger}$ & 34.6$^{\dagger}$ & 39.9$^{\dagger}$ & 44.9$^{\dagger}$ & 50.1$^{\dagger}$ \\
+    \TabIndent 10Y & \textbf{1.4}$^{\dagger}$ & 2.9 & \textbf{5.6} & \textbf{10.8} & 15.8 & 20.4$^{\dagger}$ & 25.4$^{\dagger}$ & 30.0$^{\dagger}$ & 35.2$^{\dagger}$ & 40.5$^{\dagger}$ & 45.2 & 50.3 \\
+    \TabIndent 30Y & 1.1$^{\dagger}$ & 2.6$^{\dagger}$ & 5.0$^{\dagger}$ & 10.3 & 15.3 & 20.6 & 25.7$^{\dagger}$ & 30.6$^{\dagger}$ & 35.7$^{\dagger}$ & 40.4$^{\dagger}$ & 45.0 & 49.8 \\
+    \bottomrule
+  \end{tabular*}
+  \begin{TabNote}
+  Forecasts cover 2001--2025 (6,023 dates). Hit rates are the percentage of dates on which the log-yield change falls below the forecast quantile. Bold marks an unconditional and $^{\dagger}$ a conditional coverage rejection at 5\%.
+  \end{TabNote}
+\end{table}

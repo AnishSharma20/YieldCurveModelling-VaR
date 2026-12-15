@@ -1,0 +1,18 @@
+\begin{table}[H]
+  \TabSetup
+  \caption{Accuracy, calibration and crossing with and without correlation regressors}
+  \label{tab:corr-main}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l r c r r r@{}}
+    \toprule
+    Model & rTL & MCS & UC/CC/DQ & Pass & Cross (\%) \\
+    \midrule
+    EWMA98 & 1.0000 &  & 4/13/25 & 15 & 5.60 \\
+    EWMA94 & 0.9970 &  & 4/11/19 & 18 & 4.03 \\
+    EWMA98-C & 0.9939\sig &  & 13/17/27 & 12 & 15.57 \\
+    EWMA94-C & 0.9893\sig & \inmcs & 8/14/19 & 15 & 10.24 \\
+    \bottomrule
+  \end{tabular*}
+  \begin{TabNote}
+  Forecasts cover 2001--2025 (6,023 dates). rTL is tick loss over the 23 quantiles relative to EWMA98, averaged over maturities. UC/CC/DQ count unconditional coverage, conditional coverage and dynamic quantile rejections at 5\% in the 30 tail cells, Pass counts cells where neither UC nor CC rejects, and Cross is the share of dates with crossing quantiles. $^{*}$ marks a Diebold--Mariano $p<0.05$ against EWMA98, Holm-adjusted over the models in the table, and \checkmark{} the 90\% model confidence set.
+  \end{TabNote}
+\end{table}

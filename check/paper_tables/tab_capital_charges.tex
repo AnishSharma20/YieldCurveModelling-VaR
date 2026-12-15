@@ -1,0 +1,31 @@
+\begin{table}[H]
+  \TabSetup
+  \caption{Basel daily capital charge for the 99\% portfolio Value-at-Risk}
+  \label{tab:capital-charges}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l r rr rrr@{}}
+    \toprule
+    & Charge & \multicolumn{2}{c}{Difference (\%)} & \multicolumn{3}{c}{Days in zone (\%)} \\
+    \cmidrule(lr){3-4}\cmidrule(l){5-7}
+    Forecast & (\%) & vs direct & vs $h=250$ & Green & Yellow & Red \\
+    \midrule
+    \TabGroup{7}{Historical Simulation benchmarks}
+    \TabIndent $h=250$ & 3.58 & -- & -- & 73.4 & 23.1 & 3.5 \\
+    \TabIndent $h=4{,}000$ & 3.93 & -- & +9.8 & 88.4 & 8.1 & 3.6 \\
+    \TabGroup{7}{Bottom-up forecasts, log-yield changes}
+    \TabIndent EWMA98 & 4.04 & $-$6.4 & +12.8 & 97.9 & 2.1 & 0.0 \\
+    \TabIndent COMB-ALL & 3.95 & $-$6.1 & +10.2 & 95.8 & 4.2 & 0.0 \\
+    \TabGroup{7}{Bottom-up forecasts, basis-point changes}
+    \TabIndent EWMA98 & 3.81 & +4.1 & +6.3 & 98.6 & 1.4 & 0.0 \\
+    \TabIndent COMB-ALL & 3.83 & +5.2 & +7.1 & 97.9 & 2.1 & 0.0 \\
+    \TabGroup{7}{Direct forecasts, log-yield changes}
+    \TabIndent EWMA98 & 4.31 & -- & +20.5 & 87.6 & 8.2 & 4.2 \\
+    \TabIndent COMB-ALL & 4.20 & -- & +17.3 & 88.2 & 7.7 & 4.2 \\
+    \TabGroup{7}{Direct forecasts, basis-point changes}
+    \TabIndent EWMA98 & 3.65 & -- & +2.0 & 98.3 & 1.7 & 0.0 \\
+    \TabIndent COMB-ALL & 3.65 & -- & +1.8 & 96.0 & 4.0 & 0.0 \\
+    \bottomrule
+  \end{tabular*}
+  \begin{TabNote}
+  Charges cover 2002--2025, after 250 warm-up days. Charge is the mean daily capital charge as a percentage of portfolio value. Difference is the percentage change in mean charge relative to the same model on the direct route under the same transformation (vs direct) and relative to 250-day Historical Simulation (vs $h=250$). Days in zone are the shares of days in the Basel green, yellow and red zones (Section~\ref{sec:method-capital}).
+  \end{TabNote}
+\end{table}

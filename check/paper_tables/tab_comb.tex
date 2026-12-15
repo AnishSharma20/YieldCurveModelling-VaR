@@ -1,0 +1,20 @@
+\begin{table}[H]
+  \TabSetup
+  \caption{COMB-ALL compared with its members}
+  \label{tab:comb}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l r r c r r r@{}}
+    \toprule
+    Model & rTL & $p$ vs COMB-ALL & MCS & UC/CC/DQ & Pass & Cross (\%) \\
+    \midrule
+    EWMA98 & 1.0000 & $<$0.001 &  & 4/13/25 & 15 & 5.60 \\
+    EWMA94 & 0.9970 & $<$0.001 &  & 4/11/19 & 18 & 4.03 \\
+    GO-GARCH & 0.9916\sig & 0.892 & \inmcs & 9/13/20 & 14 & 12.40 \\
+    EWMA98-C & 0.9939\sig & 0.040 &  & 13/17/27 & 12 & 15.57 \\
+    EWMA94-C & 0.9893\sig & 0.127 & \inmcs & 8/14/19 & 15 & 10.24 \\
+    COMB-ALL & 0.9905\sig & -- & \inmcs & 3/11/18 & 19 & 0.23 \\
+    \bottomrule
+  \end{tabular*}
+  \begin{TabNote}
+  Forecasts cover 2001--2025 (6,023 dates). rTL is tick loss over the 23 quantiles relative to EWMA98, averaged over maturities. $p$ vs COMB-ALL is an unadjusted Diebold--Mariano $p$-value. UC/CC/DQ count unconditional coverage, conditional coverage and dynamic quantile rejections at 5\% in the 30 tail cells, Pass counts cells where neither UC nor CC rejects, and Cross is the share of dates with crossing quantiles. $^{*}$ marks a Diebold--Mariano $p<0.05$ against EWMA98, Holm-adjusted over the five alternatives, and \checkmark{} the 90\% model confidence set.
+  \end{TabNote}
+\end{table}

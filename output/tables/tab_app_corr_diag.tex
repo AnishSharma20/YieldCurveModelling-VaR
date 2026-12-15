@@ -1,0 +1,77 @@
+\begin{table}[H]
+  \TabSetup
+  \caption{Diagnostics of the correlation regressors}
+  \label{tab:app-corr-diag}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l rrrrr r@{}}
+    \TabPanel{7}{Panel A: tail tick loss}
+    \toprule
+     & 3M & 1Y & 5Y & 10Y & 30Y & Mean \\
+    \midrule
+    \TabGroup{7}{EWMA98-C against EWMA98}
+    \TabIndent Six tails & 0.9663\sig & 0.9422\sig & 0.9907 & 1.0035 & 0.9985 & 0.9803\sig \\
+    \TabIndent Lower tail & 0.9637\sig & 0.9400\sig & 0.9968 & 1.0055 & 0.9992 & 0.9811\sig \\
+    \TabIndent Upper tail & 0.9691\sig & 0.9444\sig & 0.9845\sig & 1.0015 & 0.9977 & 0.9794\sig \\
+    \TabGroup{7}{EWMA94-C against EWMA94}
+    \TabIndent Six tails & 0.9663\sig & 0.9199\sig & 0.9942 & 1.0025 & 0.9934 & 0.9753\sig \\
+    \TabIndent Lower tail & 0.9672\sig & 0.9100\sig & 0.9953 & 1.0046 & 0.9934 & 0.9741\sig \\
+    \TabIndent Upper tail & 0.9655\sig & 0.9297\sig & 0.9931 & 1.0003 & 0.9934 & 0.9764\sig \\
+    \bottomrule
+  \end{tabular*}
+
+  \bigskip
+
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l rrr rrr r@{}}
+    \TabPanel{8}{Panel B: additional coverage rejections (UC/CC)}
+    \toprule
+ & \multicolumn{3}{c}{Lower tail} & \multicolumn{3}{c}{Upper tail} & \\
+    Comparison & 1\% & 2.5\% & 5\% & 95\% & 97.5\% & 99\% & Sum \\
+    \midrule
+    EWMA98-C against EWMA98 & +3/+2 & +3/0 & +2/+1 & 0/$-$1 & $-$1/0 & +2/+2 & +9/+4 \\
+    EWMA94-C against EWMA94 & +2/+2 & +1/+1 & +1/+1 & 0/0 & 0/$-$1 & 0/0 & +4/+3 \\
+    \bottomrule
+  \end{tabular*}
+
+  \bigskip
+
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l rrrrr@{}}
+    \TabPanel{6}{Panel C: coefficient variability}
+    \toprule
+    Model & 1\% & 5\% & 50\% & 95\% & 99\% \\
+    \midrule
+    \TabGroup{6}{Mean over the five maturities}
+    \TabIndent EWMA98-C & 0.0155 & 0.0090 & 0.0017 & 0.0086 & 0.0183 \\
+    \TabIndent EWMA94-C & 0.0125 & 0.0062 & 0.0010 & 0.0064 & 0.0135 \\
+    \TabGroup{6}{3M}
+    \TabIndent EWMA98-C & 0.0364 & 0.0210 & 0.0023 & 0.0192 & 0.0455 \\
+    \TabIndent EWMA94-C & 0.0316 & 0.0151 & 0.0013 & 0.0185 & 0.0389 \\
+    \bottomrule
+  \end{tabular*}
+
+  \bigskip
+
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l rrr rrr@{}}
+    \TabPanel{7}{Panel D: persistence of the factor correlations}
+    \toprule
+ & \multicolumn{3}{c}{AR(1)} & \multicolumn{3}{c}{Half-life (days)} \\
+    Decay & $\rho_{12}$ & $\rho_{13}$ & $\rho_{23}$ & $\rho_{12}$ & $\rho_{13}$ & $\rho_{23}$ \\
+    \midrule
+    $\lambda=0.98$ & 0.9989 & 0.9954 & 0.9987 & 638 & 151 & 525 \\
+    $\lambda=0.94$ & 0.9939 & 0.9798 & 0.9927 & 112 & 34 & 94 \\
+    \bottomrule
+  \end{tabular*}
+
+  \bigskip
+
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l rrr@{}}
+    \TabPanel{4}{Panel E: additional quantile crossings}
+    \toprule
+    Comparison & Lower tail (1--5\%) & Middle (10--90\%) & Upper tail (95--99\%) \\
+    \midrule
+    EWMA98-C against EWMA98 & +361 & +625 & +119 \\
+    EWMA94-C against EWMA94 & +346 & $-$13 & +102 \\
+    \bottomrule
+  \end{tabular*}
+  \begin{TabNote}
+  Forecasts cover 2001--2025 (6,023 dates). Each correlation model is compared with its counterpart without correlations. Panel A gives tick-loss ratios, with $^{*}$ marking an unadjusted two-sided Diebold--Mariano $p<0.05$. Panels B and E sum the additional unconditional/conditional coverage rejections and crossings of adjacent quantiles over the maturities. Panel C uses rolling 4,000-day windows. The half-life is $\ln 0.5/\ln\phi$ trading days, with $\phi$ the AR(1) coefficient.
+  \end{TabNote}
+\end{table}

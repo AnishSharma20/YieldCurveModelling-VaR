@@ -1,0 +1,20 @@
+\begin{table}[H]
+  \TabSetup
+  \caption{Bond-return tick loss of standard deviations against variances}
+  \label{table:p1-scale-timing-score-w4000}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l rrrrr@{}}
+    \toprule
+    Timing & 3M & 1Y & 5Y & 10Y & 30Y \\
+    \midrule
+    \TabGroup{6}{2001--2019, 4,513 dates}
+    \TabIndent Contemporaneous timing & 1.0113 & 0.9977 & 0.9925\sig & 0.9925\sig & 0.9970 \\
+    \TabIndent Lagged timing & 1.0111 & 0.9975 & 0.9941\sig & 0.9947\sig & 0.9986 \\
+    \TabGroup{6}{2001--2025, 6,023 dates}
+    \TabIndent Contemporaneous timing & 1.0237 & 1.0028 & 0.9911\sig & 0.9908\sig & 0.9940 \\
+    \TabIndent Lagged timing & 1.0205 & 1.0006 & 0.9921\sig & 0.9928\sig & 0.9959 \\
+    \bottomrule
+  \end{tabular*}
+  \begin{TabNote}
+  rTL is the bond-return tick loss over the 23 quantiles with standard-deviation regressors relative to variance regressors under the same timing, so values below one favour standard deviations. $^{*}$ marks a Diebold--Mariano $p<0.05$, Holm-adjusted over the four comparisons at each maturity.
+  \end{TabNote}
+\end{table}

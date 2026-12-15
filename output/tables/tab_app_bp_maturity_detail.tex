@@ -1,0 +1,71 @@
+\begin{table}[H]
+  \TabSetup
+  \caption{Basis-point changes by maturity}
+  \label{tab:app-bp-maturity-detail}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l rrrrr@{}}
+    \TabPanel{6}{Panel A: UC/CC/DQ rejections and passing cells}
+    \toprule
+    Model & 3M & 1Y & 5Y & 10Y & 30Y \\
+    \midrule
+    \TabGroup{6}{2001--2025, 6,023 dates}
+    \TabIndent EWMA98 & 5/6/6 (0) & 5/6/6 (0) & 2/2/4 (4) & 0/0/4 (6) & 0/3/4 (3) \\
+    \TabIndent EWMA94 & 5/6/6 (0) & 6/6/6 (0) & 3/3/2 (3) & 0/0/2 (6) & 0/1/3 (5) \\
+    \TabIndent GO-GARCH & 3/5/5 (1) & 4/6/6 (0) & 1/1/3 (5) & 1/1/3 (5) & 2/3/3 (3) \\
+    \TabIndent EWMA98-C & 4/6/6 (0) & 2/5/6 (1) & 0/0/3 (6) & 1/0/4 (5) & 1/3/4 (3) \\
+    \TabIndent EWMA94-C & 4/5/6 (1) & 1/4/5 (2) & 0/0/1 (6) & 0/0/3 (6) & 1/3/3 (3) \\
+    \TabIndent COMB-ALL & 6/6/6 (0) & 6/6/6 (0) & 1/0/1 (5) & 0/0/3 (6) & 1/3/3 (3) \\
+    \TabGroup{6}{2001--2019, 4,513 dates}
+    \TabIndent EWMA98 & 6/6/6 (0) & 6/6/6 (0) & 2/2/2 (4) & 0/0/4 (6) & 1/2/3 (3) \\
+    \TabIndent EWMA94 & 6/6/6 (0) & 6/6/6 (0) & 3/2/2 (3) & 0/0/4 (6) & 0/0/3 (6) \\
+    \TabIndent GO-GARCH & 6/6/6 (0) & 6/6/6 (0) & 0/0/1 (6) & 1/0/3 (5) & 0/0/4 (6) \\
+    \TabIndent EWMA98-C & 4/6/6 (0) & 2/3/6 (3) & 0/0/4 (6) & 1/0/3 (5) & 0/2/3 (4) \\
+    \TabIndent EWMA94-C & 3/4/6 (1) & 0/0/4 (6) & 0/0/0 (6) & 2/1/4 (4) & 0/0/3 (6) \\
+    \TabIndent COMB-ALL & 6/6/6 (0) & 6/6/6 (0) & 0/0/0 (6) & 1/0/3 (5) & 0/1/4 (5) \\
+    \bottomrule
+  \end{tabular*}
+
+  \bigskip
+
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l rrrrr@{}}
+    \TabPanel{6}{Panel B: dates with crossing quantiles (\%)}
+    \toprule
+    Model & 3M & 1Y & 5Y & 10Y & 30Y \\
+    \midrule
+    \TabGroup{6}{2001--2025, 6,023 dates}
+    \TabIndent EWMA98 & 0.91 & 0.30 & 0.17 & 0.03 & 0.00 \\
+    \TabIndent EWMA94 & 1.21 & 0.22 & 0.05 & 0.03 & 0.58 \\
+    \TabIndent GO-GARCH & 0.88 & 0.23 & 0.03 & 0.12 & 0.65 \\
+    \TabIndent EWMA98-C & 15.64 & 13.78 & 2.04 & 0.40 & 3.02 \\
+    \TabIndent EWMA94-C & 4.55 & 9.90 & 3.77 & 0.48 & 0.71 \\
+    \TabIndent COMB-ALL & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+    \TabGroup{6}{2001--2019, 4,513 dates}
+    \TabIndent EWMA98 & 0.27 & 0.04 & 0.22 & 0.04 & 0.00 \\
+    \TabIndent EWMA94 & 1.26 & 0.04 & 0.07 & 0.00 & 0.22 \\
+    \TabIndent GO-GARCH & 1.15 & 0.18 & 0.04 & 0.16 & 0.86 \\
+    \TabIndent EWMA98-C & 18.52 & 18.01 & 1.95 & 0.47 & 3.41 \\
+    \TabIndent EWMA94-C & 5.12 & 11.68 & 4.68 & 0.62 & 0.40 \\
+    \TabIndent COMB-ALL & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+    \bottomrule
+  \end{tabular*}
+
+  \bigskip
+
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l rrr@{}}
+    \TabPanel{4}{Panel C: violation clustering, 3M, lower tail, 2001--2025}
+    \toprule
+    Model & 1\% & 2.5\% & 5\% \\
+    \midrule
+    \TabGroup{4}{Log-yield changes}
+    \TabIndent EWMA98 & 10/89 ($<$0.001) & 29/174 ($<$0.001) & 49/316 ($<$0.001) \\
+    \TabIndent COMB-ALL & 6/73 ($<$0.001) & 23/166 ($<$0.001) & 38/298 ($<$0.001) \\
+    \TabIndent EWMA94-C & 7/90 ($<$0.001) & 21/176 ($<$0.001) & 37/298 ($<$0.001) \\
+    \TabGroup{4}{Basis-point changes}
+    \TabIndent EWMA98 & 20/58 ($<$0.001) & 28/119 ($<$0.001) & 47/225 ($<$0.001) \\
+    \TabIndent COMB-ALL & 4/36 ($<$0.001) & 13/114 ($<$0.001) & 28/215 ($<$0.001) \\
+    \TabIndent EWMA94-C & 4/77 ($<$0.001) & 19/198 ($<$0.001) & 41/357 ($<$0.001) \\
+    \bottomrule
+  \end{tabular*}
+  \begin{TabNote}
+  Panels A and B use basis-point changes as in Table~\ref{tab:app-bp-maturity}, Panel B. Panel A counts rejections at 5\% among the six tail cells of each maturity, with the cells where neither UC nor CC rejects in parentheses. Panel B gives the share of dates with crossing quantiles at that maturity, and Panel C consecutive over all violations with the DQ $p$, as in Table~\ref{tab:app-comb-caviar}.
+  \end{TabNote}
+\end{table}

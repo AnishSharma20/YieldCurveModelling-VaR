@@ -1,0 +1,37 @@
+\begin{table}[H]
+  \TabSetup
+  \caption{Coverage rejections with the dynamic quantile test}
+  \label{tab:app-dq}
+  \begin{tabular}{@{}l rr rr@{}}
+    \toprule
+    & \multicolumn{2}{c}{2001--2025} & \multicolumn{2}{c}{2001--2019} \\
+    \cmidrule(lr){2-3}\cmidrule(l){4-5}
+    Model & UC/CC/DQ & DQ only & UC/CC/DQ & DQ only \\
+    \midrule
+    \TabGroup{5}{Maturities, 30 tail cells}
+    \TabIndent EWMA98 & 4/13/25 & 12 & 4/8/24 & 16 \\
+    \TabIndent EWMA94 & 4/11/19 & 8 & 6/9/18 & 9 \\
+    \TabIndent GJR-GARCH & 4/10/18 & 8 & 5/8/19 & 11 \\
+    \TabIndent EGARCH & 7/13/22 & 9 & 6/7/18 & 11 \\
+    \TabIndent Component GARCH & 6/8/16 & 8 & 6/9/16 & 7 \\
+    \TabIndent BEKK & 18/20/26 & 7 & 18/18/27 & 9 \\
+    \TabIndent DCC-GARCH & 5/12/18 & 6 & 8/8/18 & 10 \\
+    \TabIndent GO-GARCH & 9/13/20 & 8 & 10/11/18 & 7 \\
+    \TabIndent EWMA98-C & 13/17/27 & 10 & 12/15/25 & 10 \\
+    \TabIndent EWMA94-C & 8/14/19 & 5 & 8/9/19 & 10 \\
+    \TabIndent EWMA98-6 & 8/16/23 & 9 & 5/8/22 & 14 \\
+    \TabIndent COMB-ALL & 3/11/18 & 7 & 3/5/18 & 13 \\
+    \midrule
+    \TabGroup{5}{Portfolio, three VaR levels}
+    \TabIndent Bottom-up, EWMA98          & 3/3/3 & 0 & 3/2/3 & 1 \\
+    \TabIndent Bottom-up, COMB-ALL        & 3/3/2 & 0 & 2/1/2 & 1 \\
+    \TabIndent Direct, EWMA98             & 1/0/0 & 0 & 0/0/0 & 0 \\
+    \TabIndent Direct, COMB-ALL           & 0/0/0 & 0 & 0/0/0 & 0 \\
+    \TabIndent HS, $h=250$                & 1/1/3 & 2 & 1/1/3 & 2 \\
+    \TabIndent HS, $h=4{,}000$            & 0/1/3 & 2 & 0/1/3 & 2 \\
+    \bottomrule
+  \end{tabular}
+  \begin{TabNote}
+  UC/CC/DQ count unadjusted unconditional coverage, conditional coverage and dynamic quantile rejections at 5\%, among the 30 tail cells for maturities and the three VaR levels for the portfolio. DQ only counts DQ rejections without a CC rejection. The bottom-up route uses log-yield changes and the direct route factors built on basis-point changes. Standard GARCH is omitted because its regressors equal those of DCC-GARCH.
+  \end{TabNote}
+\end{table}
